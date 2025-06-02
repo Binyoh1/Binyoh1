@@ -4,7 +4,7 @@
 - 💞️ I’m looking forward to collaborating on Data Analytics, Python, SQL, and Sustainable Energy projects.
 - In my free time, I enjoy listening to music, watching interesting videos about a wide variety of topics on YouTube, reading books, and playing video games.
 - 📫 How to reach me: 
-  - [LinkedIn](https://www.linkedin.com/in/binyoh-langhe-theodore-471b28162/)
+  - [LinkedIn](https://www.linkedin.com/in/binyoh-langhe-theodore)
   - Email: langhetheo@gmail.com
   - [Medium](https://medium.com/@Binyoh)
   - [Tableau Public](https://public.tableau.com/app/profile/binyoh.langhe.theodore/vizzes)
