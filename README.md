@@ -5,7 +5,7 @@
 - In my free time, I enjoy reading books, listening to music, watching interesting videos about a wide variety of topics on YouTube, and playing video games.
 - 📫 How to reach me: 
   - [LinkedIn](https://www.linkedin.com/in/binyoh-langhe-theodore)
-  - Email: [langhetheo@gmail.com](langhetheo@gmail.com)
+  - Email: [langhetheo@gmail.com](mailto:langhetheo@gmail.com)
   - [Medium](https://medium.com/@Binyoh)
   - [Tableau Public](https://public.tableau.com/app/profile/binyoh.langhe.theodore/vizzes)
   - [Kaggle](https://www.kaggle.com/binyoh)
